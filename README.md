@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Aman Yadav 👋
 
-<!--
-**amanydv-2k26/amanydv-2k26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BCA Student @ Integral University, Lucknow**  
+**Aspiring Software Developer**
 
-Here are some ideas to get you started:
+- 🌱 Currently learning **C programming** and programming fundamentals
+- 🐍 Exploring **Python** basics
+- 💻 Building strong foundations in problem-solving and software development
+- 📍 Lucknow, Uttar Pradesh, India
+- 🔗 LinkedIn: [linkedin.com/in/amanydv10](https://www.linkedin.com/in/amanydv10)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I'm Learning
+`C` · `Python` · `Git` · `GitHub`
+
+### Currently Focused On
+Writing clean code, understanding core concepts deeply, and improving every day.
